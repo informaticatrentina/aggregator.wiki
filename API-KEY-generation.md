@@ -25,9 +25,11 @@ or in Mongo shell (easier):
 ### Utilities
 
 * random string generation
+
   `$ cat /dev/urandom | tr -dc 'a-zA-Z0-9' | fold -w 16`
 
-* timestamp generation:
+* timestamp generation
+
   `$ date +%s`
 
 
