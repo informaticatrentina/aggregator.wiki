@@ -26,7 +26,7 @@ or in Mongo shell (easier):
 
 * random string generation
 
-  `$ cat /dev/urandom | tr -dc 'a-zA-Z0-9' | fold -w 16`
+  `$ cat /dev/urandom | tr -dc 'a-zA-Z0-9' | fold -w 16 | head -n 10`
 
 * timestamp generation
 
