@@ -8,7 +8,7 @@ This can be done in different ways
 
 ```json
 {
- "key" : "ARandoMSTr1ng",
+  "key" : "ARandoMSTr1ng",
   "application" : "pianosalute",
   "status" : 1,
   "created" : "1422633872"
