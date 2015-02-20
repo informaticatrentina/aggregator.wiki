@@ -22,15 +22,12 @@ or in Mongo shell (easier):
 > db.apikey.insert({"key" : "ARandoMSTr1ng", "application" : "pianosalute", "status" : 1, "created" : "1422633872" })
 ```
 
-## Utilities
-
+### Utilities
 
 * random string generation
-
-`$ cat /dev/urandom | tr -dc 'a-zA-Z0-9' | fold -w 16`
+  `$ cat /dev/urandom | tr -dc 'a-zA-Z0-9' | fold -w 16`
 
 * timestamp generation:
-
-`$ date +%s`
+  `$ date +%s`
 
 
