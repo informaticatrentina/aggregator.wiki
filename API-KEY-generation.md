@@ -17,4 +17,7 @@ This can be done in different ways
 
 or in Mongo shell (easier):
 
-`db.apikey.insert({"key" : "ARandoMSTr1ng", "application" : "New site", "status" : 1, "created" : "1422633872" })`
+```
+> use aggregator
+> db.apikey.insert({"key" : "ARandoMSTr1ng", "application" : "pianosalute", "status" : 1, "created" : "1422633872" })
+```
