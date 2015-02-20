@@ -9,9 +9,9 @@ This can be done in different ways
 ```json
 {
   "key" : "ARandoMSTr1ng",
-  "application" : "pianosalute",
+  "application" : "pianosalute", // application name
   "status" : 1,
-  "created" : "1422633872"
+  "created" : "1422633872" // a timestamp
 }
 ```
 
