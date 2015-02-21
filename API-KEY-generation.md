@@ -1,4 +1,4 @@
-In order to use the Aggregator, an app needs its own API KEY
+In order to use the Aggregator, an app needs its own API KEY.
 The API KEY needs to be added in the Aggregator in the `apikey` collection.
 This can be done in different ways
 
